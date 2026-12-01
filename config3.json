@@ -9,11 +9,11 @@
   "appStatus": "active",
   "statusMessage": "PARINOOS is temporarily under maintenance. Please try again later.",
   "bannerEnabled": true,
-  "bannerTitle": "Best Choice",
-  "bannerSubtitle": "Advertise",
+  "bannerTitle": "",
+  "bannerSubtitle": "",
   "bannerLinkUrl": "https://google.com",
   "bannerImageUrl": "https://github.com/ITUPSTUDIO/check.connection/blob/main/Glossy%20Three-Panel%20%E2%80%9CGet%20Seen%E2%80%9D%20Banner.gif",
-  "bannerWidth": 970,
+  "bannerWidth": 950,
   "bannerHeight": 200,
   "bannerFitMode": "Stretch"
 }
