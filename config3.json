@@ -1,0 +1,22 @@
+{
+  "appName": "PARINOOS",
+  "currentVersion": "1.0.0",
+  "minSupportedVersion": "1.0.0",
+  "latestVersion": "1.0.0",
+  "forceUpdate": false,
+  "updateUrl": "https://example.com/parinoos/download",
+  "updateMessage": "A new mandatory update is available. Please update PARINOOS to continue.",
+  "appStatus": "active",
+  "statusMessage": "PARINOOS is temporarily under maintenance. Please try again later.",
+  "banner": {
+    "enabled": true,
+    "title": "PARINOOS Pro & Sponsor Space",
+    "url": "https://example.com/parinoos",
+    "width": 600,
+    "height": 80,
+    "responsiveWidthRatio": 0.92,
+    "maxWidth": 880,
+    "minHeight": 64,
+    "maxHeight": 120
+  }
+}
